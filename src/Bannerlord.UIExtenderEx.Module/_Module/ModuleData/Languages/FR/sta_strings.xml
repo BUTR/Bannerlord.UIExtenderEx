@@ -5,12 +5,18 @@
     <tag language="Français"/>
   </tags>
   <strings>
-    <string id="eySpdc25EE" text="Alerte depuis Bannerlord.UIExtenderEx!"/>
-    <string id="FE6ya1gzZR" text="Le module {REQUIRED_MODULE} n'a pas été trouvé !"/>
-    <string id="EvI6KPAqTT" text="Le module incompatible {DENIED_MODULE} a été trouvé !"/>
-    <string id="5G9zffrgMh" text="{MODULE} est chargé avant {REQUIRED_MODULE} !{NL}Assurez-vous que {MODULE} soit chargé après lui !"/>
-    <string id="UZ8zfvudMs" text="{MODULE} est chargé après {REQUIRED_MODULE} !{NL}Assurez-vous que {MODULE} soit chargé avant lui !"/>
-    <string id="FcR4BXnhx8" text="{MODULE} a des directives d'ordre de mod mutuellement exclusives spécifiées pour le module {REQUIRED_MODULE} !"/>
-    <string id="eXs6FLm5DP" text="Il est fortement conseillé de fermer le jeu maintenant. Souhaitez-vous fermer le jeu ?"/>
+    <string id="eySpdc25EE" text="Avertissement de Bannerlord.UIExtenderEx !"/>
+    <string id="FE6ya1gzZR" text="Le module {REQUIRED_MODULE} est manquant !"/>
+    <string id="EvI6KPAqTT" text="Un module incompatible {DENIED_MODULE} a été détecté !"/>
+    <string id="5G9zffrgMh" text="{MODULE} est chargé avant {REQUIRED_MODULE} !{NL}Assurez-vous que {MODULE} soit chargé après lui !"/>
+    <string id="UZ8zfvudMs" text="{MODULE} est chargé après {REQUIRED_MODULE} !{NL}Assurez-vous que {MODULE} soit chargé avant lui !"/>
+    <string id="FcR4BXnhx8" text="{MODULE} définit des règles d'ordre de chargement contradictoires pour {REQUIRED_MODULE} !"/>
+    <string id="eXs6FLm5DP" text="Il est fortement recommandé de fermer le jeu maintenant. Souhaitez-vous fermer le jeu ?"/>
+    <string id="ODH5APqM" text="Débogage"/>
+    <string id="FP3G0cfi" text="Exporter le XML"/>
+    <string id="rBkPEIL7" text="Décider s'il faut supprimer le fichier XML pré-généré à après un patch."/>
+    <string id="Rz5cGy1vNa" text="Exporter le code généré"/>
+    <string id="Tq9dHx4mBo" text="Enregistre le code C# généré pour un fichier vidéo patché à côté des préfabriqués compilés mis en cache."/>
+    <string id="Jc4tVw7nRe" text="Mesurer les temps d'exécution"/>
   </strings>
 </base>
